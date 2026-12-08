@@ -9,5 +9,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY *.py ./
 
 ENV DATA_DIR=/data PYTHONUNBUFFERED=1
-VOLUME /data
 CMD ["python", "bot.py"]
